@@ -1,0 +1,23 @@
+# 源码运行依赖（仅开发/从源码运行需要）
+# 便携包 runtime/ 中已内置，最终用户无需安装
+
+PySide6==6.7.3
+paddlepaddle==2.6.2
+paddleocr==2.7.3
+protobuf==3.20.3
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow>=10
+rapidfuzz>=3.0
+pandas>=2.0
+openpyxl>=3.1
+PyYAML>=6
+psutil>=5.9
+
+# 语音辅助（可选，默认关闭）
+faster-whisper==1.1.1
+ctranslate2==4.9.3
+av==18.1.1
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+opencc-python-reimplemented==0.1.7
